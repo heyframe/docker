@@ -1,0 +1,10 @@
+{
+  "name": "heyframe/docker",
+  "type": "metapackage",
+  "license": "MIT",
+  "description": "Docker image for HeyFrame 6 production",
+  "require": {
+    "heyframe/core": ">=6.7.0.0",
+    "heyframe/deployment-helper": "*"
+  }
+}
